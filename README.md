@@ -1,13 +1,12 @@
 ## Hi 👋, I'm Sriram Magesh
 
 ## 👨‍💻 About Me
-I'm a B Tech Computer Science student at NIT Bhopal. I'm passionate about Software Development, for building useful Software, Applications & continously improving my programming and coding skills. 
+I'm a B Tech Computer Science student at NIT Bhopal. I'm passionate about Cybersecurity, IT/ICS OT, Software Development, for building and protecting useful Software, Applications & continously improving my programming and Cybersecurity skills. 
 
-- 🌱 Currently learning Software Development & pursuing Computer Science (UG).
-- 💡 Interested in App & Game Development, Website Development & Artificial Intelligence and Open Source.
-- 🚀 Building few projects to improve my programming & coding skills.
+- 🌱 Currently learning IT/OT Cybersecurity, Software Development & pursuing Computer Science (UG).
+- 💡 Interested in Cybersecurity, IT/OT, Software Development + Artificial Intelligence and Open Source.
+- 🚀 Building few projects to improve my skills & project set.
 - 📫 Reach: srirammagesh11april2008@gmail.com
-- ⚡ Fun Fact: I enjoy solving programming, coding challenges and learning new technologies.
 
 ---
 
@@ -46,9 +45,8 @@ I'm a B Tech Computer Science student at NIT Bhopal. I'm passionate about Softwa
 
 ## 🎯 Current Goals
 - Contribute to Open Source Projects & solve Real World Problems.
-- Build impactful full-stack applications and projects.
+- Build impact full Cybersecurity Projects. 
 - Strengthen Data Structures & Algorithms, System Design, OOPS & Networking.
-- Prepare for Software Development Engineer (SDE) & Software related roles and become Industry Ready - Software Engineer.
 
 ---
 
