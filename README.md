@@ -1,18 +1,27 @@
 ## Hi 👋, I'm Sriram Magesh
+---
+🎓 B.Tech CSE @ MANIT Bhopal'30 | 🛡️ Aspiring Cybersecurity Engineer (IT/OT) | 💻 Cybersecurity & Networking Enthusiast | 🌍 Open-Source Contributor | 💼 Former Intern @ Pega Systems |📍 Based In Al Khobar, Saudi Arabia | 🌐 Open To Global Collaboration | 
 
+---
 ## 👨‍💻 About Me
-I'm a B Tech Computer Science student at NIT Bhopal. I'm passionate about Cybersecurity, IT/ICS OT, Software Development, for building and protecting useful Software, Applications & continously improving my programming and Cybersecurity skills. 
+---
+I'm a Computer Science Student with a strong interest in Cybersecurity, IT/OT, Safety & Networking. Currently, exploring the fundamentals & developing my knowledge in the domain.
 
-- 🌱 Currently learning IT/OT Cybersecurity, Software Development & pursuing Computer Science (UG).
-- 💡 Interested in Cybersecurity, IT/OT, Software Development + Artificial Intelligence and Open Source.
-- 🚀 Building few projects to improve my skills & project set.
-- 📫 Reach: srirammagesh11april2008@gmail.com
+Areas Of Interest:
+
+- **Cybersecurity Fundamentals:** Understanding Security Concepts, Common Threats, and Defensive Security Practices.
+- **Networking:** Learning Computer Networking, Security Networking, TCP/IP Standards.
+- **Operating Systems:** Understanding Linux/Windows Environments.
+- **Programming:** Strengthening my Programming Fundamentals & Problem Solving Skills.
+- **IT/OT Cybersecurity:** Exploring Industrial Control Systems (ICS), Operational Technology (OT), and the Security Of Critical Systems & Infrastructure.
+
+My long-term goal is to grow into an IT/OT Cybersecurity Professional and contribute to securing industrial environments and critical infrastructure.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Languages
+### Programming Languages
 - HTML
 - CSS
 - JavaScript
@@ -27,32 +36,16 @@ I'm a B Tech Computer Science student at NIT Bhopal. I'm passionate about Cybers
 
 ---
 
-### Tools
+### Development Tools
 - Visual Studio Code (IDE)
 - Git & Github (VCS)
 - Operating System (OS)
 
 ---
 
-## 📌 Featured Projects
-- 🌐 Project 1 - App Gate Application
-- 🌐 Project 2 - Timatic Clone Website
-- 🌐 Project 3 - DXB Pulse - Guide 
-- 🌐 Project 4 - AI - Movie Maker
-- 🌐 Project 5 - Uni Vibe Website
+## 📌 Featured Repositories
 
----
-
-## 🎯 Current Goals
-- Contribute to Open Source Projects & solve Real World Problems.
-- Build impact full Cybersecurity Projects. 
-- Strengthen Data Structures & Algorithms, System Design, OOPS & Networking.
-
----
-
-## 📈 GitHub Stats
-
-> GitHub stats and activity cards will be added here later.
+Project Repositories will be featured and added soon.
 
 ---
 
@@ -61,3 +54,4 @@ I'm a B Tech Computer Science student at NIT Bhopal. I'm passionate about Cybers
 - GitHub: https://github.com/SriramMagesh2008
 - LinkedIn: www.linkedin.com/in/sriram-m-70aa372b0
 
+---
