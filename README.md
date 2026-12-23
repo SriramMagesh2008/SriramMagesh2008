@@ -1,6 +1,6 @@
 ## Hi 👋, I'm Sriram Magesh
 
-🎓 B.Tech CSE @ MANIT Bhopal'30 | 🛡️ Aspiring Cybersecurity Engineer (IT/OT) | 💻 Cybersecurity & Networking Enthusiast | 🌍 Open-Source Contributor | 💼 Former Intern @ Pega Systems |📍 Based In Al Khobar, Saudi Arabia | 🌐 Open To Global Collaboration | 
+🎓 B.Tech CSE @ MANIT Bhopal'30 | 🛡️ Aspiring Cybersecurity Engineer (IT/OT) | 💻 Cybersecurity & Networking Enthusiast | 🌍 Open-Source Contributor | 💼 Former Intern @ Pega Systems |📍 Based In Al Khobar, Saudi Arabia | 🌐 Open Global Collaboration | 
 
 ---
 
