@@ -46,7 +46,8 @@ My long-term goal is to grow into an IT/OT Cybersecurity Professional and contri
 
 ## 📌 Featured Repositories
 
-1. OT Sentinel Project - [OT - Senitel Project](https://github.com/SriramMagesh2008/OT-Senitel-Project?utm_source=chatgpt.com)
+1. OT Sentinel Project - [OT - Senitel Project](https://github.com/SriramMagesh2008/OT-Senitel-Project.git)
+2. Vulnscope Project - [Vulnscope - Project](https://github.com/SriramMagesh2008/Vulnscope-Project.git)
 
 ---
 
